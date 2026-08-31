@@ -1,0 +1,54 @@
+.faq-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+@media (min-width: 992px) {
+  .faq-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.faq-sidebar {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .faq-sidebar {
+    width: 350px;
+    position: sticky;
+    top: 120px;
+  }
+}
+
+.faq-info-card {
+  background: white;
+  padding: var(--space-2xl) var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.faq-info-icon {
+  color: var(--primary-color);
+  margin-bottom: var(--space-md);
+  display: flex;
+  justify-content: center;
+}
+
+.faq-info-card h3 {
+  color: var(--primary-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.faq-info-card p {
+  margin-bottom: var(--space-lg);
+  font-size: 0.95rem;
+}
+
+.faq-list {
+  flex: 1;
+}

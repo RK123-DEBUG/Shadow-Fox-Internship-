@@ -1,0 +1,36 @@
+.facility-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background-color: white;
+  padding: var(--space-md) var(--space-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+}
+
+.facility-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light);
+}
+
+.facility-icon {
+  background-color: var(--primary-light);
+  color: var(--primary-color);
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.facility-title {
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  margin: 0;
+}

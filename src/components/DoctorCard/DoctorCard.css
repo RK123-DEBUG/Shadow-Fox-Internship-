@@ -1,0 +1,42 @@
+.doctor-card {
+  background-color: var(--bg-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-normal);
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-light);
+}
+
+.doctor-image-placeholder {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto var(--space-lg);
+  background-color: var(--bg-soft);
+  color: var(--primary-color);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid var(--primary-light);
+}
+
+.doctor-name {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-xs);
+  color: var(--text-main);
+}
+
+.doctor-role {
+  color: var(--primary-color);
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
